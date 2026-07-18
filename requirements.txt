@@ -1,0 +1,8 @@
+pandas
+scipy
+matplotlib
+seaborn
+scikit-posthocs
+autopep8
+seaborn
+statsmodels
